@@ -1,6 +1,13 @@
 # Intelligent Web Dashboard
 
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-Python-000000?style=flat-square&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 React + Flask + MongoDB full-stack app: sentiment analysis (with voice input), image classification, a live stats dashboard (Chart.js), and prediction history.
+
+> Need a zero-backend Vercel preview? See [Fullstack-ai](https://github.com/jumakitula/Fullstack-ai).
 
 ```
 Browser -> React (Vite) -> Flask REST API -> MongoDB
